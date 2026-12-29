@@ -25,12 +25,3 @@ class Solution:
                 result.append(word1[letter])
 
         return "".join(result) 
-
-
-solution = Solution()
-
-print(solution.mergeAlternately("ab", "pqrs"))
-print(solution.mergeAlternately("abcd", "pq"))
-print(solution.mergeAlternately("", "abc"))
-
-
